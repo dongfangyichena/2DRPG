@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 013ff28fdddcbb04d816591c582016fc, type: 3}
+  m_Name: Bee Enemy Character Data SO
+  m_EditorClassIdentifier: 
+  maxHP: 10
+  invincibleDuration: 0.5
+  hurtForce: 5
+  knockbackForce: 8
+  damage: 10
+  normalSpeed: 80
+  chaseSpeed: 180
+  waitTime: 1

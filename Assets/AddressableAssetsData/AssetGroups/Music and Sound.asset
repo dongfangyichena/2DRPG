@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Music and Sound
+  m_EditorClassIdentifier: 
+  m_GroupName: Music and Sound
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 6fb1531374f7b954ea386344112d3dbc
+  m_SerializeEntries:
+  - m_GUID: 61d9bc6e142c51c4abb580f832b29bd6
+    m_Address: BKMusic
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 89b6f767f917d514da7191026a6a577c
+    m_Address: Chest
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8ee946bc6575c10488784d943763a5e9
+    m_Address: attack1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a10bdbc3b211fe042b51d56851031e75
+    m_Address: attack2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0d2dabdcd664a548be0e86a20c02d8c
+    m_Address: Water
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 8b117c0883bb51e4c863d8fe5c07a7cd, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 6f844dbb2d025f64da6da1963938fb7d, type: 2}
+    - {fileID: 11400000, guid: 69968a47cd1031b42a1da934c23d5036, type: 2}

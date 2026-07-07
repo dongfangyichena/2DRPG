@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Item
+  m_EditorClassIdentifier: 
+  m_GroupName: Item
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 00db43027884703428204a8c8a702465
+  m_SerializeEntries:
+  - m_GUID: 10596a70f6b239542b2a53463dc00720
+    m_Address: /Data/SOData/HealthPotion.assetOData/HealthPotion.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Items
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 456cd5e51ac48d84699e47b78bb192e6
+    m_Address: Assets/Scripts/GameScene/Data/SOData/wudi Consumable SO.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Items
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 8b117c0883bb51e4c863d8fe5c07a7cd, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 56fc623e4e830f244a1cb406b1236b82, type: 2}
+    - {fileID: 11400000, guid: 8a5b5ac78f136204896955d9beaa860a, type: 2}

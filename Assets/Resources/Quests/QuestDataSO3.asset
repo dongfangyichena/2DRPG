@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa7034c768365694e81e585e1198eb71, type: 3}
+  m_Name: QuestDataSO3
+  m_EditorClassIdentifier: 
+  questID: 3
+  questName: "\u4EA4\u836F\u6C34"
+  description: "\u4EA4\u7ED9npc\u4E00\u74F6\u836F\u6C34"
+  questType: 2
+  targetID: health_potion
+  targetCount: 1
+  goldReward: 200
+  itemRewards:
+  - itemID: health_potion
+    count: 10
+  - itemID: invincible_potion
+    count: 1

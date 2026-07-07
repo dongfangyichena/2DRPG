@@ -1,0 +1,61 @@
+﻿# ============ Unity ============
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ============ Unity Generated ============
+*.csproj
+*.sln
+*.unityproj
+*.booProj
+*.userprefs
+*.pidb
+*.apk
+*.aab
+*.exe
+*.DS_Store
+*.pdb
+*.mdb
+
+# ============ IDE / Editor ============
+.vs/
+.idea/
+*.swp
+*~
+.consulo/
+
+# Rider
+.idea/
+
+# VS Code (keep settings)
+.vscode/settings.json
+
+# ============ XLua Generated ============
+Assets/XLua/Gen/
+
+# ============ Build Output ============
+ServerData/
+
+# ============ OS ============
+Thumbs.db
+Desktop.ini
+
+# ============ Codex ============
+.codely-cli/
+auto-saves/
+tool-outputs/
+extensions/
+
+# ============ Hot Update Local ============
+work/
+
+# ============ Crash / Memory Dumps ============
+*.mdb.meta
+Crashlytics/

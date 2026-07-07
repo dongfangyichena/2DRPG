@@ -1,0 +1,5 @@
+id,speakerName,text,nextID,choiceNextIDs,choiceTexts,endAction
+1,商人,年轻人，来买东西？,2,,,
+2,商人,想买点什么？,0,3|4,看看货物|不了,
+3,商人,随便挑！,0,,,OpenShop
+4,商人,欢迎再来！,0,,,

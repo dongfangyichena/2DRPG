@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa7034c768365694e81e585e1198eb71, type: 3}
+  m_Name: KillBoar
+  m_EditorClassIdentifier: 
+  questID: 1
+  questName: "\u51FB\u6740\u91CE\u732A"
+  description: "\u4F60\u9700\u8981\u6740\u4E00\u53EA\u91CE\u732A"
+  questType: 0
+  targetID: Boar
+  targetCount: 1
+  goldReward: 10
+  itemRewards:
+  - itemID: health_potion
+    count: 3

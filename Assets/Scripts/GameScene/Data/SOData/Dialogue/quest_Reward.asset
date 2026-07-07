@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca9763c94237f2f41b6cb715e78343dd, type: 3}
+  m_Name: quest_Reward
+  m_EditorClassIdentifier: 
+  entryID: 1
+  entries:
+  - id: 1
+    speakerName: "\u6751\u6C11"
+    text: "\u611F\u8C22\u4F60\u7684\u5E2E\u52A9\uFF0C\u613F\u98CE\u6307\u5F15\u4F60\uFF01"
+    nextID: -1
+    choiceNextIDs: 
+    choiceTexts: []
+    endAction: 

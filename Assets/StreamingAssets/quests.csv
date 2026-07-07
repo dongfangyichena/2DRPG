@@ -1,0 +1,5 @@
+﻿questID,questName,description,questType,targetID,targetCount,goldReward,itemRewards
+KillBoar_5,消灭野猪,击杀5只野猪证明你的实力,Kill,Boar,5,100,health_potion:3
+CollectHerb_3,采集草药,收集3株草药,Collect,herb,3,50,health_potion:1
+DeliverPotion_2,交付药水,把2瓶生命药水交给草药师,Deliver,health_potion,2,200,energy_potion:2|health_potion:5
+KillBoar_10,野猪杀手,击杀10只野猪,Kill,Boar,10,300,health_potion:5|energy_potion:3

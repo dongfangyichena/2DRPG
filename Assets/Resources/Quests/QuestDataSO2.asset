@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa7034c768365694e81e585e1198eb71, type: 3}
+  m_Name: QuestDataSO2
+  m_EditorClassIdentifier: 
+  questID: 2
+  questName: "\u6536\u96C6\u836F\u6C34"
+  description: "\u4F60\u8981\u6536\u96C6\u4E00\u74F6\u8840\u836F\u7ED9\u6211"
+  questType: 1
+  targetID: health_potion
+  targetCount: 1
+  goldReward: 100
+  itemRewards:
+  - itemID: health_potion
+    count: 5

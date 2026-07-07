@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Sprite
+  m_EditorClassIdentifier: 
+  m_GroupName: Sprite
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 83f95bd7ba79a1e47bc744d5e21d4df4
+  m_SerializeEntries:
+  - m_GUID: 3e33bd35cca24e6439256be64e36f4b2
+    m_Address: board_welcome
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Billboard
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 8b117c0883bb51e4c863d8fe5c07a7cd, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 53098dd4a5096db4482d154493a4c8e8, type: 2}
+    - {fileID: 11400000, guid: 9fb20a9fe270e2a4480e7c8df3578c42, type: 2}
