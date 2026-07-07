@@ -4,12 +4,9 @@
 
 ---
 
-## 🖼️ 预览
+## 🎬 演示视频
 
-<!-- TODO: 替换为实际截图/GIF -->
-<!-- ![战斗](Screenshots/combat.gif) -->
-<!-- ![背包](Screenshots/bag.png) -->
-<!-- ![对话](Screenshots/dialogue.png) -->
+[点击观看 B 站演示视频](这里替换为你的B站链接)
 
 ---
 
