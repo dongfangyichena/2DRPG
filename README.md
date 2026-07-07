@@ -6,7 +6,7 @@
 
 ## 🎬 演示视频
 
-[点击观看 B 站演示视频](这里替换为你的B站链接)
+[点击观看 B 站演示视频](https://www.bilibili.com/video/BV1EtMA6cEVo/)
 
 ---
 
